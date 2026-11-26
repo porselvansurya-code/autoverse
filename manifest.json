@@ -1,0 +1,39 @@
+{
+  "name": "AUTOVERSE Motors",
+  "short_name": "AUTOVERSE",
+  "description": "Multi-brand car showroom in Chennai: compare cars, book test drives and view cars in 3D and AR.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0e0e0f",
+  "theme_color": "#0e0e0f",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book a test drive",
+      "url": "./index.html#testdrive"
+    },
+    {
+      "name": "Find my car",
+      "url": "./index.html#finder"
+    }
+  ]
+}

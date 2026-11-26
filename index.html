@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AUTOVERSE Motors – Car Showroom</title>
+<meta name="theme-color" content="#0e0e0f">
+<meta name="description" content="AUTOVERSE Motors: multi-brand car showroom in Chennai. Compare cars, book test drives, view cars in 3D and AR.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/features.css">
+</head>
+<body>
+<a class="skip" href="#app" onclick="document.getElementById('app').focus()">Skip to content</a>
+<div class="util"><div class="w"><span>Showroom open Mon–Sat · 9:30 am – 7:00 pm</span><span>Call us: +91 6381392753</span></div></div>
+<header>
+  <div class="w nv">
+    <a class="logo" href="#home">AUTO<b>VERSE</b></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#home">Home</a><a href="#cars">Cars</a><a href="#finder">Find my car</a><a href="#showroom">Showroom</a>
+      <a href="#compare">Compare <span id="cn"></span></a><a href="#dealers">Dealers</a><a href="#accessories">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="hx">
+      <a href="#wishlist" aria-label="Wishlist"><span aria-hidden="true">♡</span><span id="wn"></span></a>
+      <button id="lg" class="lgb" type="button" aria-label="Switch to Tamil">தமிழ்</button>
+      <button id="ib" type="button" hidden>Install app</button>
+      <a class="btn s hdr-cta" href="#testdrive">Book a test drive</a>
+      <button id="mb" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="ft2">
+  <div class="w">
+    <div class="g3">
+      <div><div class="logo" style="color:#fff">AUTO<b>VERSE</b></div><p style="margin-top:10px">Your multi-brand car showroom. New cars, clear pricing, friendly advice.</p></div>
+      <div><h4>Explore</h4><a href="#cars">All cars</a><a href="#showroom">Showroom</a><a href="#compare">Compare cars</a><a href="#finder">Find my car</a><a href="#fuelcost">Fuel cost calculator</a><a href="#qrcodes">QR codes</a></div>
+      <div><h4>Company</h4><a href="#about">About us</a><a href="#testdrive">Book a test drive</a><a href="#dealers">Dealers</a><a href="#accessories">Accessories &amp; service</a><a href="#contact">Contact</a><a href="#admin">Staff login</a></div>
+      <div><h4>Visit us</h4><p>12 Velocity Avenue<br>Chennai, Tamil Nadu<br>autoverse@gmail.com</p></div>
+    </div>
+    <p>© 2026 AUTOVERSE Motors.</p>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/draco/draco_decoder.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/extras-data.js"></script>
+<script defer src="js/ferrari-model.js"></script>
+<script defer src="js/models.js"></script>
+<script defer src="js/showroom.js"></script>
+<script defer src="js/features.js"></script>
+<script defer src="js/app.js"></script>
+</body>
+</html>

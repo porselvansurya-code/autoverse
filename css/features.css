@@ -1,0 +1,119 @@
+/* AUTOVERSE – styles for the extra features. Loaded after style.css. */
+
+/* ---------- Accessibility ---------- */
+.skip{position:absolute;left:-999px;top:8px;background:#111;color:#fff;padding:10px 16px;border-radius:6px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid #1a56db;outline-offset:2px}
+.btn:focus-visible,nav a:focus-visible{outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+main:focus{outline:none}
+.note{font-size:13px;color:var(--mu);margin-top:8px}
+.note code{background:var(--soft);padding:1px 5px;border-radius:4px;font-size:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- Faster-feeling images: shimmer until the photo arrives ---------- */
+.cd .im,.big,.hi,.zm,.mvb{background:linear-gradient(100deg,#ececec 30%,#f6f6f6 50%,#ececec 70%) 0 0/200% 100%;animation:shim 1.4s linear infinite}
+.hi,.zm{background-color:#1b1b1c;background-image:linear-gradient(100deg,#1b1b1c 30%,#262628 50%,#1b1b1c 70%)}
+@keyframes shim{to{background-position:-200% 0}}
+nav a{padding:8px 9px;font-size:14px}
+
+/* ---------- Header extras ---------- */
+.hx{display:flex;gap:8px;align-items:center}
+.hx a:not(.btn),.hx button:not(#mb){border:1px solid var(--ln);background:#fff;border-radius:6px;padding:7px 10px;font:600 14px inherit;cursor:pointer;color:var(--ink);line-height:1.2}
+.hx a:not(.btn):hover,.hx button:not(#mb):hover{border-color:var(--ink)}
+.hx button[hidden]{display:none}
+#wn:not(:empty){background:var(--ac);color:#fff;border-radius:999px;padding:0 6px;font-size:12px;margin-left:2px}
+
+/* ---------- Generic blocks ---------- */
+.fx{margin-top:44px}
+.tile{display:block;border:1px solid var(--ln);border-radius:10px;padding:20px;background:#fff;transition:box-shadow .2s,transform .2s}
+.tile:hover{box-shadow:0 8px 26px rgba(0,0,0,.1);transform:translateY(-2px)}
+.tile i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;border-radius:8px;background:#fdece4;font-size:22px;margin-bottom:10px}
+.tile b{display:block;font-size:17px;margin-bottom:4px}.tile p{color:var(--mu);font-size:15px;margin:0}
+.bd{display:inline-block;background:#e7f6ec;color:#14602f;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700;margin-left:6px;vertical-align:middle}
+.bd.big{background:var(--dk);color:#fff;margin:0 0 8px;font-size:13px;padding:3px 12px}
+.chk{display:flex;gap:8px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:500}.chk input{width:auto;margin-top:4px}
+.hbtn{min-width:42px}
+
+/* ---------- Variants + on-road ---------- */
+.vcols{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:start;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:24px}
+.chipset{border:0;padding:0;margin:0 0 12px;display:flex;gap:8px;flex-wrap:wrap}.chipset legend{font-size:12px;color:var(--mu);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;padding:0}
+.chp{display:inline-block;margin:0;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:500}
+.chp input{position:absolute;opacity:0;width:1px;height:1px}
+.chp span{display:inline-block;border:1px solid #c9ccd0;border-radius:999px;padding:7px 14px;cursor:pointer;background:#fff}
+.chp input:checked+span{background:var(--dk);color:#fff;border-color:var(--dk)}
+.chp input:focus-visible+span{outline:3px solid #1a56db;outline-offset:2px}
+.orp td{text-align:right;white-space:nowrap}.orp .tot th,.orp .tot td{font-weight:700;font-size:17px;border-top:2px solid var(--ink);color:var(--ink)}.orp th{width:auto}
+.tabs button[aria-selected=true]{background:var(--dk);color:#fff;border-color:var(--dk)}
+
+/* ---------- Fuel cost ---------- */
+.fcx{display:grid;grid-template-columns:1fr 1.3fr;gap:26px;align-items:start}
+.fcg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.fcc{border:1px solid var(--ln);border-radius:10px;padding:16px;background:#fff;font-size:14px;color:var(--mu)}.fcc b{color:var(--ink);font-size:17px}
+.fcc.best{border-color:#14602f;box-shadow:inset 0 0 0 1px #14602f}
+.big2{font-size:28px;font-weight:800;color:var(--ink);margin:6px 0}.big2 small{font-size:13px;font-weight:500;color:var(--mu)}
+
+/* ---------- Reviews ---------- */
+.st{color:#b45309;letter-spacing:2px;font-size:18px}.avg{margin-bottom:16px}
+.starin{border:0;padding:0;margin:0 0 6px;display:flex;gap:2px;flex-wrap:wrap}.starin legend{font-size:12px;color:var(--mu);font-weight:600;text-transform:uppercase;letter-spacing:.05em;padding:0;margin-bottom:4px;float:left;width:100%}
+.starin label{margin:0;cursor:pointer;font-size:32px;line-height:1;color:#b9bdc2;text-transform:none;letter-spacing:0}
+.starin label.on{color:#b45309}.starin input{position:absolute;opacity:0;width:1px;height:1px}
+.starin label:focus-within{outline:3px solid #1a56db;border-radius:4px}
+
+/* ---------- 3D / AR ---------- */
+.mvb{border-radius:10px;overflow:hidden;position:relative}.mvb img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.mvbig .mvb{max-width:760px}
+model-viewer{width:100%;height:340px;background:#f4f5f6;--poster-color:transparent}
+.mvb.live{background:none;animation:none}.mvb .note{padding:0 10px 8px}
+.arbtn{position:absolute;bottom:14px;left:50%;transform:translateX(-50%)}
+.cmp td{vertical-align:top}.cmp td.bt{background:#effaf3;font-weight:700;color:#14602f}.cmp .mvb img{width:210px;max-width:100%}.cmp model-viewer{width:230px;height:170px}
+
+/* ---------- QR ---------- */
+.qrb{display:flex;gap:22px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:20px}
+.qrc{background:#fff;padding:8px;display:inline-block;line-height:0;border:1px solid var(--ln);border-radius:8px;min-width:60px;min-height:60px}.qrc img{display:block}
+.qrg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px}.qrg figure{margin:0;text-align:center;break-inside:avoid}.qrg figcaption{font-size:13px;margin-top:6px}
+@media print{header,footer,.util,.noprint,#maxb,#maxp,#toast,.crumb{display:none!important}.qrg{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- Quiz ---------- */
+.qz{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;align-items:end}
+.fm .why{font-size:13px;color:var(--mu);margin-top:8px}
+
+/* ---------- Test drive + admin ---------- */
+.slots{display:flex;gap:8px;flex-wrap:wrap}
+.sl{margin:0;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:500}.sl input{position:absolute;opacity:0;width:1px;height:1px}
+.sl span{display:block;border:1px solid #c9ccd0;border-radius:8px;padding:8px 14px;cursor:pointer;background:#fff;text-align:center;min-width:84px}.sl small{display:block;font-size:11px;color:var(--mu)}
+.sl input:checked+span{background:var(--ac);color:#fff;border-color:var(--ac)}.sl input:checked+span small{color:#fff}
+.sl input:focus-visible+span{outline:3px solid #1a56db;outline-offset:2px}
+.sl.off span{background:var(--soft);color:#767b82;cursor:not-allowed;text-decoration:line-through}
+.rv.ok{border-color:#14602f}
+.stats .rv b{display:block;font-size:30px;color:var(--ac);line-height:1.1}
+.adt th{width:auto;white-space:nowrap}.adt td,.adt th{font-size:14px}.adt select{padding:6px 8px;min-width:120px}
+
+/* ---------- Dealers ---------- */
+.dl{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;align-items:start}
+.br{border:1px solid var(--ln);border-radius:10px;padding:16px 18px;margin-bottom:14px;background:#fff}.br.on{border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+.brn{all:unset;display:block;cursor:pointer;width:100%}.brn:focus-visible{outline:3px solid #1a56db;outline-offset:4px}.brn b{font-size:17px}.brn small{display:block;color:var(--mu)}
+.br p{margin:6px 0 8px;font-size:14px;color:var(--mu)}.hrs{list-style:none;padding:0;margin:0 0 10px;font-size:14px}.hrs li{padding:3px 0}
+.pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700;margin-left:4px}.pill.go{background:#e7f6ec;color:#14602f}.pill.no{background:#fde8e8;color:#9b1c1c}
+.mp{position:sticky;top:88px}.mp iframe{width:100%;height:480px;border:1px solid var(--ln);border-radius:10px}
+
+/* ---------- Accessories ---------- */
+.acx{grid-template-columns:1fr 320px}.acx .fs{position:sticky;top:88px}
+.ci{list-style:none;padding:0;margin:0 0 10px}.ci li{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:8px 0;border-bottom:1px solid var(--ln);font-size:14px}.ci li .btn{grid-column:1/3;justify-self:start}
+.ctot{margin:10px 0 14px}.ctot b{font-size:20px}
+
+/* ---------- Max assistant ---------- */
+.maxb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:80;background:var(--dk);color:#fff;border:0;border-radius:999px;padding:13px 20px;font:600 15px inherit;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.maxp{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:85;width:360px;max-width:calc(100vw - 32px);height:480px;max-height:calc(100vh - 110px);background:#fff;border:1px solid var(--ln);border-radius:14px;box-shadow:0 14px 44px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden}
+.maxp[hidden]{display:none}
+.maxh{display:flex;align-items:center;gap:8px;background:var(--dk);color:#fff;padding:12px 14px}.maxh span{font-size:12px;color:#c9cbce;flex:1}
+.maxi{background:#2a2a2c;border:0;color:#fff;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:15px}.maxi.on{background:#c62828;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+.maxm{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px;background:#fafafa}
+.msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.45}.msg.bot{background:#fff;border:1px solid var(--ln);align-self:flex-start}.msg.me{background:var(--ac);color:#fff;align-self:flex-end}
+.msg a{color:#1a56db;text-decoration:underline}
+.maxq{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px;border-top:1px solid var(--ln)}.maxq button{border:1px solid #c9ccd0;background:#fff;border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer}
+#maxf{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--ln)}#maxf input{padding:9px 10px}
+
+@media(max-width:900px){.vcols,.fcx,.dl,.acx{grid-template-columns:1fr}.mp,.acx .fs{position:static}.mp iframe{height:320px}.hx .lgb{display:inline-block}}
+@media(max-width:520px){.maxp{right:8px;left:8px;width:auto;max-width:none}.hx a span.lbl{display:none}}
